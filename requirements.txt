@@ -6,6 +6,6 @@ sqlalchemy[asyncio]==2.0.36
 aiosqlite==0.20.0
 python-dotenv==1.0.1
 docker==7.1.0
-cryptography==44.0.0
+cryptography==50.0.0
 itsdangerous==2.2.0
 sse-starlette==2.2.1
